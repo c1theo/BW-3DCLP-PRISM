@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use BW-3DCLP-PRISM, please cite this preprint and repository."
+title: "BW-3DCLP-PRISM: Clean-Room Fixed-Point Coplanar-Merging Maximal Empty Spaces, 64-Bit Bitset Residual Volume-Loss VCS, and Multi-Island Guillotine-Block Beam Search Across All 700 Official OR-Library 3D Container Loading Benchmarks"
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: BespokeWorks AI Ltd
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+date-released: 2026-12-27
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-3DCLP-PRISM"
